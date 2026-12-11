@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 class Solution {
     public int reversePairs(int[] nums) {
         int a = nums.length;
