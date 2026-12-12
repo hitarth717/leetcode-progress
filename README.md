@@ -7,12 +7,14 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/hitarth717/leetcode-progress/tree/master/0073-set-matrix-zeroes) |
+| [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 ## Hash Table
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/hitarth717/leetcode-progress/tree/master/0073-set-matrix-zeroes) |
 | [0652-find-duplicate-subtrees](https://github.com/hitarth717/leetcode-progress/tree/master/0652-find-duplicate-subtrees) |
+| [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 ## Matrix
 |  |
@@ -33,5 +35,22 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## String
 |  |
 | ------- |
+| [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
+## Binary Search
+|  |
+| ------- |
+| [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+## Trie
+|  |
+| ------- |
+| [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+## Sorting
+|  |
+| ------- |
+| [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 <!---LeetCode Topics End-->
