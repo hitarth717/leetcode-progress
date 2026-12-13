@@ -14,6 +14,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/hitarth717/leetcode-progress/tree/master/0073-set-matrix-zeroes) |
 | [0652-find-duplicate-subtrees](https://github.com/hitarth717/leetcode-progress/tree/master/0652-find-duplicate-subtrees) |
+| [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 ## Matrix
@@ -35,6 +36,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## String
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 ## Binary Search
@@ -52,5 +54,18 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## Sorting
 |  |
 | ------- |
+| [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+## Greedy
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
+## Counting
+|  |
+| ------- |
+| [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 <!---LeetCode Topics End-->
