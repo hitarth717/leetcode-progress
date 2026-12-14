@@ -8,6 +8,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/hitarth717/leetcode-progress/tree/master/0073-set-matrix-zeroes) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+| [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 ## Hash Table
 |  |
@@ -17,6 +18,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+| [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 ## Matrix
 |  |
@@ -40,6 +42,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+| [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 ## Binary Search
 |  |
@@ -58,6 +61,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | ------- |
 | [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+| [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 ## Greedy
 |  |
 | ------- |
