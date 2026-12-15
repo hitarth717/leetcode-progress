@@ -10,6 +10,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
+| [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 ## Hash Table
 |  |
 | ------- |
@@ -24,6 +25,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/hitarth717/leetcode-progress/tree/master/0073-set-matrix-zeroes) |
+| [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 ## Tree
 |  |
 | ------- |
@@ -32,6 +34,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0652-find-duplicate-subtrees](https://github.com/hitarth717/leetcode-progress/tree/master/0652-find-duplicate-subtrees) |
+| [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -97,4 +100,8 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
