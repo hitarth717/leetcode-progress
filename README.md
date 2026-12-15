@@ -52,6 +52,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 ## Trie
 |  |
@@ -84,4 +85,16 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/hitarth717/leetcode-progress/tree/master/0842-split-array-into-fibonacci-sequence) |
+## Math
+|  |
+| ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
+## Minimax
+|  |
+| ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
+## Game Theory
+|  |
+| ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
 <!---LeetCode Topics End-->
