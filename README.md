@@ -13,6 +13,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
+| [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,6 +24,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
+| [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 ## Matrix
 |  |
 | ------- |
@@ -54,6 +56,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+| [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -61,6 +64,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 ## Trie
 |  |
 | ------- |
@@ -71,6 +75,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
+| [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 ## Greedy
 |  |
 | ------- |
