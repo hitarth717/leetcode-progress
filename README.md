@@ -18,6 +18,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/hitarth717/leetcode-progress/tree/master/0073-set-matrix-zeroes) |
+| [0205-isomorphic-strings](https://github.com/hitarth717/leetcode-progress/tree/master/0205-isomorphic-strings) |
 | [0652-find-duplicate-subtrees](https://github.com/hitarth717/leetcode-progress/tree/master/0652-find-duplicate-subtrees) |
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
@@ -46,6 +47,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/hitarth717/leetcode-progress/tree/master/0205-isomorphic-strings) |
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
