@@ -49,6 +49,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/hitarth717/leetcode-progress/tree/master/0205-isomorphic-strings) |
+| [0345-reverse-vowels-of-a-string](https://github.com/hitarth717/leetcode-progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
@@ -96,6 +97,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## Two Pointers
 |  |
 | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/hitarth717/leetcode-progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
 ## Backtracking
 |  |
