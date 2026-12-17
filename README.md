@@ -10,6 +10,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0322-coin-change](https://github.com/hitarth717/leetcode-progress/tree/master/0322-coin-change) |
 | [0413-arithmetic-slices](https://github.com/hitarth717/leetcode-progress/tree/master/0413-arithmetic-slices) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0746-min-cost-climbing-stairs](https://github.com/hitarth717/leetcode-progress/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
@@ -72,6 +73,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0413-arithmetic-slices](https://github.com/hitarth717/leetcode-progress/tree/master/0413-arithmetic-slices) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0746-min-cost-climbing-stairs](https://github.com/hitarth717/leetcode-progress/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
