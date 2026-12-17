@@ -8,6 +8,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/hitarth717/leetcode-progress/tree/master/0073-set-matrix-zeroes) |
 | [0322-coin-change](https://github.com/hitarth717/leetcode-progress/tree/master/0322-coin-change) |
+| [0413-arithmetic-slices](https://github.com/hitarth717/leetcode-progress/tree/master/0413-arithmetic-slices) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
@@ -66,6 +67,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | ------- |
 | [0322-coin-change](https://github.com/hitarth717/leetcode-progress/tree/master/0322-coin-change) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
+| [0413-arithmetic-slices](https://github.com/hitarth717/leetcode-progress/tree/master/0413-arithmetic-slices) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
@@ -128,4 +130,8 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/hitarth717/leetcode-progress/tree/master/0322-coin-change) |
+## Sliding Window
+|  |
+| ------- |
+| [0413-arithmetic-slices](https://github.com/hitarth717/leetcode-progress/tree/master/0413-arithmetic-slices) |
 <!---LeetCode Topics End-->
