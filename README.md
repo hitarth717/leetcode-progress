@@ -14,6 +14,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
+| [0978-longest-turbulent-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/0978-longest-turbulent-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
@@ -75,6 +76,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0746-min-cost-climbing-stairs](https://github.com/hitarth717/leetcode-progress/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+| [0978-longest-turbulent-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/0978-longest-turbulent-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/hitarth717/leetcode-progress/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -142,6 +144,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0413-arithmetic-slices](https://github.com/hitarth717/leetcode-progress/tree/master/0413-arithmetic-slices) |
+| [0978-longest-turbulent-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/0978-longest-turbulent-subarray) |
 ## Bit Manipulation
 |  |
 | ------- |
