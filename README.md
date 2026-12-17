@@ -15,6 +15,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/hitarth717/leetcode-progress/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hitarth717/leetcode-progress/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -33,6 +34,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/hitarth717/leetcode-progress/tree/master/0073-set-matrix-zeroes) |
 | [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/hitarth717/leetcode-progress/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Tree
 |  |
 | ------- |
@@ -71,6 +73,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/hitarth717/leetcode-progress/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hitarth717/leetcode-progress/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Trie
 |  |
