@@ -42,15 +42,18 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## Tree
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/hitarth717/leetcode-progress/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/hitarth717/leetcode-progress/tree/master/0652-find-duplicate-subtrees) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/hitarth717/leetcode-progress/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/hitarth717/leetcode-progress/tree/master/0652-find-duplicate-subtrees) |
 | [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/hitarth717/leetcode-progress/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0652-find-duplicate-subtrees](https://github.com/hitarth717/leetcode-progress/tree/master/0652-find-duplicate-subtrees) |
 ## String
 |  |
@@ -132,6 +135,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/hitarth717/leetcode-progress/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0322-coin-change](https://github.com/hitarth717/leetcode-progress/tree/master/0322-coin-change) |
 | [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 ## Knapsack Problem
