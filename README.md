@@ -19,6 +19,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/hitarth717/leetcode-progress/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hitarth717/leetcode-progress/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hitarth717/leetcode-progress/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -80,6 +81,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/hitarth717/leetcode-progress/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hitarth717/leetcode-progress/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hitarth717/leetcode-progress/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Trie
 |  |
@@ -157,4 +159,12 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0698-partition-to-k-equal-sum-subsets) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hitarth717/leetcode-progress/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hitarth717/leetcode-progress/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
