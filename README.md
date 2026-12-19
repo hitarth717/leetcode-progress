@@ -12,6 +12,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0746-min-cost-climbing-stairs](https://github.com/hitarth717/leetcode-progress/tree/master/0746-min-cost-climbing-stairs) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+| [0809-expressive-words](https://github.com/hitarth717/leetcode-progress/tree/master/0809-expressive-words) |
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 | [0978-longest-turbulent-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/0978-longest-turbulent-subarray) |
@@ -63,6 +64,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/hitarth717/leetcode-progress/tree/master/0767-reorganize-string) |
 | [0792-number-of-matching-subsequences](https://github.com/hitarth717/leetcode-progress/tree/master/0792-number-of-matching-subsequences) |
+| [0809-expressive-words](https://github.com/hitarth717/leetcode-progress/tree/master/0809-expressive-words) |
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/hitarth717/leetcode-progress/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
@@ -115,6 +117,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/hitarth717/leetcode-progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
+| [0809-expressive-words](https://github.com/hitarth717/leetcode-progress/tree/master/0809-expressive-words) |
 ## Backtracking
 |  |
 | ------- |
