@@ -17,6 +17,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
 | [0978-longest-turbulent-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/0978-longest-turbulent-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/hitarth717/leetcode-progress/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/hitarth717/leetcode-progress/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/hitarth717/leetcode-progress/tree/master/1992-find-all-groups-of-farmland) |
 | [2008-maximum-earnings-from-taxi](https://github.com/hitarth717/leetcode-progress/tree/master/2008-maximum-earnings-from-taxi) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/hitarth717/leetcode-progress/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -68,6 +69,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0833-find-and-replace-in-string](https://github.com/hitarth717/leetcode-progress/tree/master/0833-find-and-replace-in-string) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/hitarth717/leetcode-progress/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [0916-word-subsets](https://github.com/hitarth717/leetcode-progress/tree/master/0916-word-subsets) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/hitarth717/leetcode-progress/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -118,6 +120,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 | [0345-reverse-vowels-of-a-string](https://github.com/hitarth717/leetcode-progress/tree/master/0345-reverse-vowels-of-a-string) |
 | [0763-partition-labels](https://github.com/hitarth717/leetcode-progress/tree/master/0763-partition-labels) |
 | [0809-expressive-words](https://github.com/hitarth717/leetcode-progress/tree/master/0809-expressive-words) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/hitarth717/leetcode-progress/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Backtracking
 |  |
 | ------- |
