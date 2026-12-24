@@ -132,6 +132,7 @@ Track LeetCode problem-solving progress, code, and learning notes.
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/hitarth717/leetcode-progress/tree/master/0319-bulb-switcher) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/hitarth717/leetcode-progress/tree/master/0375-guess-number-higher-or-lower-ii) |
 ## Minimax
 |  |
@@ -180,4 +181,8 @@ Track LeetCode problem-solving progress, code, and learning notes.
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hitarth717/leetcode-progress/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/hitarth717/leetcode-progress/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
